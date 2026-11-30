@@ -165,7 +165,14 @@ export default async function Home() {
                 </Suspense>
               </div>
             </PopIn>
-            <div className="mt-2 max-w-prose text-left">
+            <figure className="mt-6 flex w-full items-center justify-center gap-3">
+              <span aria-hidden className="hidden h-px w-8 bg-border sm:block" />
+              <blockquote className="text-balance text-[11px] font-bold uppercase tracking-[0.18em] text-muted-foreground">
+                &ldquo;All defeat is psychological until death&rdquo;
+              </blockquote>
+              <span aria-hidden className="hidden h-px w-8 bg-border sm:block" />
+            </figure>
+            <div className="mt-4 max-w-prose text-center">
               <p className="leading-relaxed">
                 Welcome to my website! I am a{' '}
                 <span className="z-10 cursor-pointer px-1 -mx-1 hover:bg-background rounded inline-block relative font-bold text-cyan-600 dark:text-cyan-400 hover:text-cyan-900 dark:hover:text-cyan-300 transition-all duration-100 ease-in-out hover:-rotate-2 hover:scale-110">
