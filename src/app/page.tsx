@@ -64,6 +64,21 @@ const projects = [
     external: true,
   },
   {
+    href: 'https://mapant.us',
+    image: '/images/projects/mapant.png',
+    title: 'MapAnt US',
+    description: 'Automatically generated orienteering maps of the United States, built from LiDAR data.',
+    external: true,
+  },
+  {
+    href: 'https://study.projectorienteering.com',
+    image: '/images/projects/running-economy.png',
+    title: 'Running Economy Study',
+    description:
+      'A lactate study in orienteers on running economy beyond the treadmill, comparing lab and forest testing.',
+    external: true,
+  },
+  {
     href: 'https://www.stanfordrunningclub.com/',
     image: '/images/projects/src.webp',
     title: 'Stanford Running Club',
